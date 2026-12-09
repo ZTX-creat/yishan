@@ -3,9 +3,10 @@
 09 菜单编排 / 10 份数与食材汇总
 运行：python draw_cater.py
 """
+import os
 import sys
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan\wireframes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wlib import *   # noqa: F401,F403  (共用原语库，禁止改)
 
 # ---------------------------------------------------------------- 私有原语

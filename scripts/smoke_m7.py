@@ -3,6 +3,7 @@
 用法：起服务后 python scripts/smoke_m7.py
 """
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
@@ -83,7 +84,7 @@ check("采购量是取整过的",
 # 手算核对：大米 = Σ(份数 × 每份克数) × 1.08 / 1000
 db_check = None
 try:
-    sys.path.insert(0, r"D:\dsh大肥鱼\yishan")
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from sqlalchemy import func as F
     from sqlalchemy import select as S
     from backend.db import SessionLocal

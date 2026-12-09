@@ -3,11 +3,12 @@
 用法：起服务后 python scripts/smoke_m8.py
 """
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 

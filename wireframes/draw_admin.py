@@ -4,9 +4,10 @@
 12_admin_audit  审计日志与 LLM 回放
 只使用 wlib 原语；本文件新增的原语一律 a_ 前缀。
 """
+import os
 import sys
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan\wireframes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wlib import *          # noqa: F401,F403
 from PIL import ImageFont
 

@@ -6,11 +6,12 @@
   3. 没过敏的老人不受「未核验」影响（他本来就没有需要比对的过敏原）
 """
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 

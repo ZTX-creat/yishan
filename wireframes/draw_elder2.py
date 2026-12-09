@@ -4,9 +4,10 @@
 05 语音助手
 绘制：Pillow + 共用原语库 wlib.py（不改动 wlib）
 """
+import os
 import sys
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan\wireframes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wlib import *
 
 # ================= e2_ 专用原语（不改 wlib） =================

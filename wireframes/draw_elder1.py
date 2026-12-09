@@ -3,10 +3,11 @@
 01_menu 明日餐单 / 02_recommend 午餐推荐 / 03_dish 菜品详情
 共用原语来自 wlib.py；本文件自定义原语以 e1_ 前缀开头。
 """
+import os
 import sys
 import math
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan\wireframes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wlib
 from wlib import *
 from PIL import Image, ImageDraw

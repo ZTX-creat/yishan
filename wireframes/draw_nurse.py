@@ -3,9 +3,10 @@
 06 老人档案列表 / 07 档案编辑（硬约束） / 08 未选餐名单 + 代选
 共用 wlib.py 的原语，本文件只补充 n_ 前缀的自定义原语。
 """
+import os
 import sys
 
-sys.path.insert(0, r"D:\dsh大肥鱼\yishan\wireframes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wlib import *  # noqa: E402,F401
 
 GROUPS = [

@@ -3,6 +3,7 @@
 用法：先起服务（8000 端口），再 python scripts/smoke_m2.py
 """
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
@@ -176,7 +177,7 @@ if mid:
 
 # 收尾：把被锁定的菜单恢复，避免影响其他测试与演示
 try:
-    sys.path.insert(0, r"D:\dsh大肥鱼\yishan")
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from sqlalchemy import text
     from backend.db import SessionLocal
     _db = SessionLocal()

@@ -3,6 +3,7 @@
 用法：起服务后 python scripts/smoke_web.py
 """
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
@@ -47,7 +48,7 @@ def check(name, cond, detail=""):
 
 # 前置：确保明天菜单处于可提交状态（其他测试可能锁过）
 try:
-    sys.path.insert(0, r"D:\dsh大肥鱼\yishan")
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from sqlalchemy import text
     from backend.db import SessionLocal
     _db = SessionLocal()
