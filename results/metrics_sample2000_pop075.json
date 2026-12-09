@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-09 17:14:20",
+  "dataset": {
+    "n_users": 2000,
+    "n_items": 26511,
+    "n_train": 51783,
+    "n_test_pos": 8337
+  },
+  "protocol": {
+    "k": 10,
+    "negatives": 100,
+    "seeds": [
+      1
+    ],
+    "neg_sampling": "pop075",
+    "sample_users": 2000,
+    "max_eval_users": 0
+  },
+  "elapsed_sec": 3.5,
+  "results": [
+    {
+      "model": "PopRec",
+      "params": "",
+      "recall@10": 0.2071,
+      "recall@10_std": 0.0,
+      "ndcg@10": 0.1488,
+      "ndcg@10_std": 0.0,
+      "precision@10": 0.0699,
+      "precision@10_std": 0.0,
+      "train_sec": 0.0,
+      "n_users": 2000,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 2000,
+          "recall": 0.20705805567196822,
+          "ndcg": 0.14876556305169578,
+          "precision": 0.06995
+        }
+      ],
+      "train_sec_total": 0.0
+    },
+    {
+      "model": "ItemKNN",
+      "params": "cosine",
+      "recall@10": 0.2345,
+      "recall@10_std": 0.0,
+      "ndcg@10": 0.1453,
+      "ndcg@10_std": 0.0,
+      "precision@10": 0.0623,
+      "precision@10_std": 0.0,
+      "train_sec": 0.0,
+      "n_users": 2000,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 2000,
+          "recall": 0.2345028580531096,
+          "ndcg": 0.14526524184897427,
+          "precision": 0.062349999999999996
+        }
+      ],
+      "train_sec_total": 0.0
+    },
+    {
+      "model": "BPR",
+      "params": "f=32 lr=0.050 λ=0.010 ep=15",
+      "recall@10": 0.1962,
+      "recall@10_std": 0.0,
+      "ndcg@10": 0.1416,
+      "ndcg@10_std": 0.0,
+      "precision@10": 0.0703,
+      "precision@10_std": 0.0,
+      "train_sec": 2.05,
+      "n_users": 2000,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 2000,
+          "recall": 0.19618553200540428,
+          "ndcg": 0.14163718425803046,
+          "precision": 0.0703
+        }
+      ],
+      "train_sec_total": 2.05
+    }
+  ]
+}

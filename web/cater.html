@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>颐膳 · 配餐端</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+  /* 配餐端是 PC 后台，覆盖老人端的窄栏设定 */
+  body { background: #eef2f7; }
+  #app { max-width: 1120px; padding-bottom: 40px; background: #f7f9fc;
+         min-height: calc(100vh - 48px); margin: 24px auto; border-radius: 20px;
+         box-shadow: 0 14px 40px rgba(28,54,88,.10); overflow: hidden; }
+  .topbar { display: flex; align-items: baseline; gap: 16px; padding: 20px 28px; }
+  .topbar .who { margin-left: auto; font-size: 14px; color: var(--muted); }
+  .section { padding: 0 28px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 4px 0 22px; }
+  .kpi { background: #fff; border: 1px solid #edf1f6; border-radius: 14px; padding: 16px 18px; }
+  .kpi .k { font-size: 13px; color: var(--muted); }
+  .kpi .v { font-size: 30px; font-weight: 700; line-height: 1.2; }
+  .kpi .v small { font-size: 14px; font-weight: 400; color: var(--muted); margin-left: 4px; }
+  .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+  .tabs button {
+    border: none; background: none; font: inherit; font-size: 16px; color: var(--muted);
+    padding: 10px 16px; cursor: pointer; border-bottom: 3px solid transparent;
+  }
+  .tabs button.on { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; background: #fff;
+          border-radius: 12px; overflow: hidden; }
+  th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid #f0f4f9; }
+  th { background: #f4f7fb; color: var(--muted); font-weight: 600; font-size: 13px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+  .chip2 { display: inline-block; padding: 2px 9px; border-radius: 7px; font-size: 12px;
+           background: #eef3fa; color: #2b4a72; margin-right: 6px; }
+  .chip2.warn { background: #fcf3e4; color: #8a5c15; }
+  .chip2.bad { background: #fbece9; color: #8d2b25; }
+  .meal-block { margin-bottom: 22px; }
+  .meal-block h3 { font-size: 17px; margin: 0 0 10px; }
+  .meal-block th:nth-child(1) { width: 42%; }
+  .meal-block th:nth-child(2) { width: 18%; }
+  .meal-block th:nth-child(3) { width: 20%; }
+  .meal-block th:nth-child(4) { width: 20%; }
+  td.cat { color: var(--muted); }
+  .btnbar { display: flex; gap: 10px; margin-bottom: 16px; }
+  .empty { padding: 30px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"><div class="boot">正在加载…</div></div>
+<div id="toast" class="toast"></div>
+<script src="./cater.js"></script>
+</body>
+</html>
+

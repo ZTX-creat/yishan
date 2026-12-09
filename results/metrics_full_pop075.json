@@ -1,0 +1,246 @@
+{
+  "generated_at": "2026-12-09 17:34:41",
+  "dataset": {
+    "n_users": 17813,
+    "n_items": 41240,
+    "n_train": 463149,
+    "n_test_pos": 74656
+  },
+  "protocol": {
+    "k": 10,
+    "negatives": 100,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "neg_sampling": "pop075",
+    "sample_users": 0,
+    "max_eval_users": 0
+  },
+  "elapsed_sec": 460.5,
+  "results": [
+    {
+      "model": "PopRec",
+      "params": "",
+      "recall@10": 0.2422,
+      "recall@10_std": 0.0003,
+      "ndcg@10": 0.1709,
+      "ndcg@10_std": 0.0005,
+      "precision@10": 0.0816,
+      "precision@10_std": 0.0004,
+      "train_sec": 0.0,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.24196579966832638,
+          "ndcg": 0.17037282367945242,
+          "precision": 0.0811149160725313
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.24200317591064407,
+          "ndcg": 0.17079863424822336,
+          "precision": 0.08151911525290517
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.2426507496627477,
+          "ndcg": 0.1716432112627197,
+          "precision": 0.08212541402346601
+        }
+      ],
+      "train_sec_total": 0.0
+    },
+    {
+      "model": "ItemKNN",
+      "params": "cosine",
+      "recall@10": 0.2035,
+      "recall@10_std": 0.0002,
+      "ndcg@10": 0.1505,
+      "ndcg@10_std": 0.0005,
+      "precision@10": 0.0801,
+      "precision@10_std": 0.0003,
+      "train_sec": 0.01,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.20321004310167876,
+          "ndcg": 0.1499205187989157,
+          "precision": 0.07990793240891485
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.20361010256377488,
+          "ndcg": 0.15053580010884665,
+          "precision": 0.07988547689889407
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.20374362333028337,
+          "ndcg": 0.15118646667611227,
+          "precision": 0.0804805479144445
+        }
+      ],
+      "train_sec_total": 0.01
+    },
+    {
+      "model": "SVD",
+      "params": "f=64",
+      "recall@10": 0.2179,
+      "recall@10_std": 0.0009,
+      "ndcg@10": 0.1648,
+      "ndcg@10_std": 0.0009,
+      "precision@10": 0.0832,
+      "precision@10_std": 0.0003,
+      "train_sec": 6.16,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.21664964697449673,
+          "ndcg": 0.16380482947263236,
+          "precision": 0.0827710099365632
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.21842446234231488,
+          "ndcg": 0.1646185918176188,
+          "precision": 0.08327625891203054
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.21868134536352288,
+          "ndcg": 0.16594171340366495,
+          "precision": 0.08345590299219671
+        }
+      ],
+      "train_sec_total": 6.16
+    },
+    {
+      "model": "ALS",
+      "params": "f=32 λ=0.05 α=15 it=10",
+      "recall@10": 0.2612,
+      "recall@10_std": 0.0017,
+      "ndcg@10": 0.1923,
+      "ndcg@10_std": 0.001,
+      "precision@10": 0.0938,
+      "precision@10_std": 0.0007,
+      "train_sec": 18.61,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.2589280633383333,
+          "ndcg": 0.19085163909546002,
+          "precision": 0.09283107842586875
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.262925181690634,
+          "ndcg": 0.19321858672183295,
+          "precision": 0.09416156739459945
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.2618317839832473,
+          "ndcg": 0.1928950626551088,
+          "precision": 0.09436366698478639
+        }
+      ],
+      "train_sec_total": 18.61
+    },
+    {
+      "model": "BPR",
+      "params": "f=64 lr=0.100 λ=0.001 ep=30",
+      "recall@10": 0.2683,
+      "recall@10_std": 0.0012,
+      "ndcg@10": 0.1938,
+      "ndcg@10_std": 0.0005,
+      "precision@10": 0.0946,
+      "precision@10_std": 0.0003,
+      "train_sec": 87.86,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.26713220939400933,
+          "ndcg": 0.19317842438429877,
+          "precision": 0.094206478414641
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.26771923310533535,
+          "ndcg": 0.19384736296765437,
+          "precision": 0.09461629147252007
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.26991716012884764,
+          "ndcg": 0.19438061594252593,
+          "precision": 0.09499242126536799
+        }
+      ],
+      "train_sec_total": 87.86
+    },
+    {
+      "model": "NCF",
+      "params": "f=64 h=128 lr=1e-03 ep=10 neg=2",
+      "recall@10": 0.2375,
+      "recall@10_std": 0.0008,
+      "ndcg@10": 0.1681,
+      "ndcg@10_std": 0.0008,
+      "precision@10": 0.0827,
+      "precision@10_std": 0.0005,
+      "train_sec": 284.94,
+      "n_users": 17813,
+      "neg_mode": "pop075",
+      "seeds": [
+        {
+          "seed": 1,
+          "n_users": 17813,
+          "recall": 0.23667178944016976,
+          "ndcg": 0.16701710965318975,
+          "precision": 0.08204120586088812
+        },
+        {
+          "seed": 2,
+          "n_users": 17813,
+          "recall": 0.2373222533591787,
+          "ndcg": 0.16823827986452253,
+          "precision": 0.08282153483410994
+        },
+        {
+          "seed": 3,
+          "n_users": 17813,
+          "recall": 0.23858695231425806,
+          "ndcg": 0.1689644914445271,
+          "precision": 0.08312468421939033
+        }
+      ],
+      "train_sec_total": 284.94
+    }
+  ]
+}

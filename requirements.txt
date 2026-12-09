@@ -1,0 +1,44 @@
+# 依赖说明
+
+本项目在 **Python 3.13.7 / Windows** 上开发测试，所用版本如下。
+注意：开发环境无法访问 PyPI（`pip install` 挂起），所以全部依赖都是环境里已有的，
+没有装 `torch` / `implicit` / `alembic` / `psycopg2`，算法部分用 numpy 手写实现。
+
+## 运行时
+
+```
+fastapi==0.115.5
+uvicorn==0.32.1
+pydantic==2.14.4
+sqlalchemy==2.0.48
+scikit-learn          # SVD 基线（TruncatedSVD）
+scipy                 # 稀疏矩阵
+numpy
+pandas
+```
+
+## 数据与绘图（离线脚本）
+
+```
+pandas                # 数据导入
+numpy
+scipy
+Pillow                # ER 图 / 线框图生成
+matplotlib            # 可选，未使用（图表用 Pillow 手绘）
+```
+
+## 安装
+
+```bash
+pip install fastapi uvicorn pydantic sqlalchemy scikit-learn scipy numpy pandas pillow
+```
+
+> 如果装不上，把 `backend/`、`algorithms/`、`scripts/` 拷到任意已装上述包的
+> Python 3.11+ 环境也能跑：没有用到任何编译型依赖或私有包。
+
+## 本机环境（供参考）
+
+| 用途 | 解释器 |
+|---|---|
+| 后端 / 算法 | `D:\ppyy\python.exe`（3.13.7，已装 212 个包） |
+| 画图 / 离线脚本 | DSH 内置 python（3.12） |

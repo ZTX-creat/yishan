@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>颐膳 · 管理端</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+  body { background: #eef2f7; }
+  #app { max-width: 1080px; padding-bottom: 40px; background: #f7f9fc;
+         min-height: calc(100vh - 48px); margin: 24px auto; border-radius: 20px;
+         box-shadow: 0 14px 40px rgba(28,54,88,.10); overflow: hidden; }
+  .topbar { display: flex; align-items: baseline; gap: 16px; padding: 20px 28px; }
+  .topbar .who { margin-left: auto; font-size: 14px; color: var(--muted); }
+  .section { padding: 0 28px; }
+  .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+  .tabs button { border: none; background: none; font: inherit; font-size: 16px; color: var(--muted);
+                 padding: 10px 16px; cursor: pointer; border-bottom: 3px solid transparent; }
+  .tabs button.on { color: var(--navy); font-weight: 700; border-bottom-color: var(--navy); }
+  .card2 { background: #fff; border: 1px solid #edf1f6; border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
+  .card2 h3 { margin: 0 0 12px; font-size: 16px; }
+  .online { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .pill { background: #e8f4ec; color: #1f5c3a; border-radius: 8px; padding: 4px 12px; font-size: 13px; font-weight: 700; }
+  .pill.warn { background: #fcf3e4; color: #8a5c15; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #f0f4f9; }
+  th { background: #f4f7fb; color: var(--muted); font-size: 12px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.best td { background: #f3faf5; font-weight: 600; }
+  .bar-row { display: grid; grid-template-columns: 90px 1fr 64px; gap: 10px; align-items: center;
+             margin-bottom: 8px; font-size: 14px; }
+  .bar { height: 20px; background: #eef3f9; border-radius: 5px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: #6d8bb3; }
+  .bar i.best { background: var(--navy); }
+  .switch { display: inline-flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+  .switch button { border: none; background: #fff; padding: 7px 14px; font: inherit; font-size: 14px;
+                   color: var(--muted); cursor: pointer; }
+  .switch button.on { background: var(--navy); color: #fff; }
+  .note { font-size: 13px; color: var(--muted); line-height: 1.7; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 16px; }
+  .kpi { background: #fff; border: 1px solid #edf1f6; border-radius: 14px; padding: 14px 18px; }
+  .kpi .k { font-size: 13px; color: var(--muted); }
+  .kpi .v { font-size: 26px; font-weight: 700; }
+  .empty { padding: 30px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"><div class="boot">正在加载…</div></div>
+<div id="toast" class="toast"></div>
+<script src="./admin.js"></script>
+</body>
+</html>

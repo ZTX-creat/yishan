@@ -1,0 +1,35 @@
+# ---------- 数据（体积大，不进仓库）----------
+# Kaggle 原始数据约 614 MB，按 data/README.md 自行下载
+data/RAW_recipes.csv
+data/RAW_interactions.csv
+# 导入产物与模拟数据可随时重新生成
+data/processed/
+data/processed_mock/
+data/mock/
+
+# ---------- 运行时产物 ----------
+var/
+*.db
+*.db-journal
+*.sqlite3
+*.log
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---------- 编辑器 / 系统 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 临时文件 ----------
+*.tmp
+_tmp_*
+_smoke/
+_probe.*

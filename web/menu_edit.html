@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>颐膳 · 菜单编排</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+  body { background: #eef2f7; }
+  #app { max-width: 1180px; padding-bottom: 40px; background: #f7f9fc;
+         min-height: calc(100vh - 48px); margin: 24px auto; border-radius: 20px;
+         box-shadow: 0 14px 40px rgba(28,54,88,.10); overflow: hidden; }
+  .topbar { display: flex; align-items: center; gap: 14px; padding: 18px 26px; flex-wrap: wrap; }
+  .topbar h1 { font-size: 22px; margin: 0; }
+  .topbar .who { margin-left: auto; font-size: 14px; color: var(--muted); }
+  .section { padding: 0 26px; }
+  .bar { display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+  .tabs2 { display: flex; gap: 8px; }
+  .tabs2 button { border: 1px solid var(--line); background: #fff; border-radius: 9px;
+                  padding: 7px 16px; font: inherit; font-size: 14px; color: var(--muted); cursor: pointer; }
+  .tabs2 button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .cols3 { display: grid; grid-template-columns: 1fr 320px; gap: 18px; align-items: start; }
+  .card2 { background: #fff; border: 1px solid #edf1f6; border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; }
+  .card2 h3 { margin: 0 0 12px; font-size: 15px; }
+  .dish-row { display: flex; align-items: center; gap: 10px; padding: 7px 0;
+              border-bottom: 1px dashed #f0f4f9; font-size: 14px; }
+  .dish-row .nm { flex: 1; }
+  .dish-row .cat { color: var(--muted); font-size: 12px; }
+  .ok { color: #276844; } .bad { color: #8d2b25; } .warn { color: #8a5c15; }
+  .check { font-size: 14px; margin-bottom: 8px; display: flex; gap: 8px; }
+  input[type=date], input[type=datetime-local] {
+    font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid var(--line);
+    border-radius: 8px; background: #fff; color: var(--ink); }
+  .empty { padding: 26px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app"><div class="boot">正在加载…</div></div>
+<div id="toast" class="toast"></div>
+<script src="./menu_edit.js"></script>
+</body>
+</html>
