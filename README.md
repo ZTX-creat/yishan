@@ -37,7 +37,7 @@
 ## 快速开始
 
 ```bash
-git clone <仓库地址> && cd yishan
+git clone https://github.com/ZTX-creat/yishan.git && cd yishan
 pip install -r requirements.txt
 
 # 1) 造演示数据（24 道菜 / 120 位老人 / 21 天选餐）
