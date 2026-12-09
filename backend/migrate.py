@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """轻量迁移：没有 Alembic，用「检查列是否存在」的方式补齐新增字段。
 
 本项目在 M5 之后给 dish 加了 allergen_checked（过敏原是否已核验），
@@ -7,11 +7,18 @@
 from sqlalchemy import text
 
 from .db import engine
+from .models import Base
 
 
 def ensure_schema() -> list[str]:
-    """返回本次实际执行的变更列表，便于启动日志里显示"""
+    """返回本次实际执行的变更列表，便于启动日志里显示
+
+    先 create_all 再补列：命令行脚本（如 init_demo.py）可能直接调本函数，
+    此时库里还没有任何表，ALTER 会报 "no such table: dish"。
+    create_all 是幂等的，重复调用无副作用。
+    """
     done = []
+    Base.metadata.create_all(bind=engine)
     with engine.begin() as conn:
         if engine.dialect.name == "sqlite":
             cols = [r[1] for r in conn.exec_driver_sql("PRAGMA table_info(dish)")]
